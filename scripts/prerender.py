@@ -103,6 +103,10 @@ ROUTES = {
         "Privacy Policy — EquaCore Digital",
         "EquaCore Digital privacy policy — how we collect, use, and protect your data.",
     ),
+    "capability-statement": (
+        "Capability Statement — EquaCore Digital",
+        "EquaCore Digital capability statement — Halo platform services, independent ServiceNow services, talent augmentation, advisory, registrations, and contact details.",
+    ),
 }
 
 # Supported direct-load views that deliberately remain outside the sitemap.

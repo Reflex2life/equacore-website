@@ -934,3 +934,34 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,.btn-book:focus-visible,
 html[lang="fr"] [data-labelled-journey="claude"] .an-inputs .source-label{font-size:12px;font-weight:500;letter-spacing:0}
 html[lang="fr"] [data-labelled-journey="platform"] svg .journey-status{font-size:10.5px;font-weight:500}
 html[lang="fr"] [data-sn-operations] .sn-signals text{font-size:11.5px;font-weight:500}
+
+/* ===== Capability statement (/capability-statement) ===== */
+.cs .cs-sec{padding:4px 0 8px;border-top:1px solid rgba(0,0,0,.08)}
+.cs .cs-sec:first-child{border-top:0}
+.cs ul,.cs ol{margin:0 0 14px 20px}
+.cs li{margin-bottom:6px}
+.cs li strong{display:block;color:var(--navy)}
+.cs .cs-contact{font-style:normal}
+.cs-link{margin-top:20px;text-align:center}
+
+/* Print: light background, dark text, no site chrome. Applies to every page;
+   designed for /capability-statement (print to PDF from the browser). */
+@media print{
+  @page{margin:16mm 14mm}
+  html,body{background:#fff !important;color:#111 !important}
+  *,*::before,*::after{box-shadow:none !important;text-shadow:none !important}
+  .nav,.ft,footer,.wab,.lang-btn,.skip,.bkm,.btn,.btn-book,.ph-cta,.ft-cta,.ctb,.hd-btn,.nl-book-mobile,.cs-link,.ph-img,.ph-vl{display:none !important}
+  .pg{display:none !important}
+  .pg.act{display:block !important}
+  .rv{opacity:1 !important;transform:none !important}
+  .ph,.sec{background:#fff !important;padding:0 !important;min-height:0 !important}
+  .ph .phi,.ph .phi *,.ph-title{color:#111 !important}
+  .ph-title{font-size:24pt !important;margin:0 0 6pt !important}
+  .prose,.cs{max-width:none !important;color:#111 !important;font-size:10.5pt;line-height:1.45}
+  .prose h2,.cs h2,.cs li strong{color:#0b1f3a !important}
+  .cs h2{font-size:14pt;margin:14pt 0 6pt !important;break-after:avoid;page-break-after:avoid}
+  .cs h2+p,.cs h2+ul,.cs h2+ol{break-before:avoid;page-break-before:avoid}
+  .cs .cs-sec{break-inside:avoid-page;page-break-inside:avoid;border-top:1px solid #ccc}
+  .cs-contact,.cs-contact a{display:block;color:#111 !important;text-decoration:none}
+  a{color:#111 !important}
+}
