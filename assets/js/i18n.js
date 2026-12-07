@@ -1157,7 +1157,12 @@ const FR = {
   "Services, assets, risk, SLAs": "Services, actifs, risques, SLA",
   "From fragmented work to one connected operation.": "D’un travail fragmenté à une organisation connectée.",
   "Fragmented work connects through one platform.": "Le travail fragmenté est relié par une plateforme unique.",
-  "IT requests, infrastructure alerts, asset data, HR cases and customers connect to one platform. Three rows progress from visible to owned to measured work, giving leadership a view of services, assets, risk and SLAs.": "Les demandes IT, les alertes d’infrastructure, les données d’actifs, les dossiers RH et les clients sont reliés à une plateforme unique. Trois lignes passent de la visibilité à la prise en charge, puis à la mesure du travail, donnant à la direction une vue des services, des actifs, des risques et des SLA."
+  "IT requests, infrastructure alerts, asset data, HR cases and customers connect to one platform. Three rows progress from visible to owned to measured work, giving leadership a view of services, assets, risk and SLAs.": "Les demandes IT, les alertes d’infrastructure, les données d’actifs, les dossiers RH et les clients sont reliés à une plateforme unique. Trois lignes passent de la visibilité à la prise en charge, puis à la mesure du travail, donnant à la direction une vue des services, des actifs, des risques et des SLA.",
+  // Registrations strip (home and About), added by ENG-36 re-audit 7 Dec 2026. Agency names stay in English (official names). Pending human review.
+  "Credentials": "Accréditations",
+  "Registrations & Compliance": "Enregistrements et conformité",
+  "EquaCore Digital is registered with the Nigerian regulatory and professional bodies that govern how we operate, employ, and deliver.": "EquaCore Digital est enregistrée auprès des organismes réglementaires et professionnels nigérians qui encadrent notre fonctionnement, nos recrutements et nos prestations.",
+  "Freshworks Platform": "Plateforme Freshworks"
 };
 const FR_ATTR = {
   "EquaCore Digital - Home": "EquaCore Digital - Accueil",
@@ -1181,7 +1186,12 @@ const FR_ATTR = {
   "e.g. ServiceNow CSA, CAD; HaloITSM Admin": "ex. ServiceNow CSA, CAD ; administrateur HaloITSM",
   "Anything you'd like us to know (optional)": "Tout ce que vous souhaitez nous indiquer (facultatif)",
   "Select a platform (optional)": "Choisissez une plateforme (facultatif)",
-  "Select…": "Choisissez…"
+  "Select…": "Choisissez…",
+  "Bureau of Public Procurement (BPP) logo": "Logo du Bureau of Public Procurement (BPP)",
+  "Computer Professionals Registration Council of Nigeria (CPN) logo": "Logo du Computer Professionals Registration Council of Nigeria (CPN)",
+  "Industrial Training Fund (ITF) logo": "Logo de l’Industrial Training Fund (ITF)",
+  "National Information Technology Development Agency (NITDA) logo": "Logo de la National Information Technology Development Agency (NITDA)",
+  "Nigeria Social Insurance Trust Fund (NSITF) logo": "Logo du Nigeria Social Insurance Trust Fund (NSITF)"
 };
 // ===== END TRANSLATION DICTIONARY =====
 
