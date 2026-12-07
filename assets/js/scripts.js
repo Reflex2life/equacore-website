@@ -2,7 +2,7 @@
 const t=s=>(window.t||(x=>x))(s);
 
 // Page titles for SEO
-const titles={home:'EquaCore Digital — Digital Operations. Delivered Right.',services:'Services — EquaCore Digital','health-check':'ITSM Health Check — EquaCore Digital',servicenow:'ServiceNow Talent, Managed Operations & Independent Advisory — EquaCore Digital',haloitsm:'Halo Services (HaloITSM, HaloPSA, HaloCRM) — EquaCore Digital',freshworks:'Freshworks Services & Implementation — EquaCore Digital',anthropic:'Responsible Claude Adoption — EquaCore Digital',openai:'OpenAI Adoption & Integration — EquaCore Digital',talent:'Platform-ready Talent — EquaCore Digital','talent-pool':'Join Our Talent Pool — EquaCore Digital',engagement:'Engagement Models — EquaCore Digital',about:'About — EquaCore Digital',markets:'Where we work — EquaCore Digital',contact:'Contact — EquaCore Digital',privacy:'Privacy Policy — EquaCore Digital','thank-you':'Thank You — EquaCore Digital','enquiry-thanks':'Message Received — EquaCore Digital'};
+const titles={home:'EquaCore Digital — Digital Operations. Delivered Right.',services:'Services — EquaCore Digital','health-check':'ITSM Health Check — EquaCore Digital',servicenow:'ServiceNow Talent, Managed Operations & Independent Advisory — EquaCore Digital',haloitsm:'Halo Services (HaloITSM, HaloPSA, HaloCRM) — EquaCore Digital',freshworks:'Freshworks Services & Implementation — EquaCore Digital',anthropic:'Responsible Claude Adoption — EquaCore Digital',openai:'OpenAI Adoption & Integration — EquaCore Digital',talent:'Platform-ready Talent — EquaCore Digital','talent-pool':'Join Our Talent Pool — EquaCore Digital',engagement:'Engagement Models — EquaCore Digital',about:'About — EquaCore Digital',markets:'Where we work — EquaCore Digital',contact:'Contact — EquaCore Digital',privacy:'Privacy Policy — EquaCore Digital','capability-statement':'Capability Statement — EquaCore Digital','thank-you':'Thank You — EquaCore Digital','enquiry-thanks':'Message Received — EquaCore Digital'};
 
 // Per-route meta descriptions — answer-first, distinct per page so each indexed URL has its own snippet (SEO + AI answer engines)
 const descs={
@@ -20,7 +20,8 @@ const descs={
   about:'EquaCore Digital is a Full Halo Technology Alliance Partner, Freshworks Partner, Anthropic Partner and OpenAI Partner, with independent ServiceNow services. Founded by service management practitioners and based in Lagos, Nigeria.',
   markets:'EquaCore Digital is based in Lagos, Nigeria, and works with organisations in Nigeria, across West Africa, the UK and Europe.',
   contact:'Contact EquaCore Digital to discuss platform-ready talent, platform implementation, managed operations or advisory in Nigeria, West Africa, the UK and Europe.',
-  privacy:'EquaCore Digital privacy policy — how we collect, use, and protect your data.'
+  privacy:'EquaCore Digital privacy policy — how we collect, use, and protect your data.',
+  'capability-statement':'EquaCore Digital capability statement — Halo platform services, independent ServiceNow services, talent augmentation, advisory, registrations, and contact details.'
 };
 
 // Update canonical, description, and Open Graph/Twitter meta to match the active route.
@@ -61,7 +62,7 @@ function showPage(id){
   document.querySelectorAll('.pg').forEach(p=>p.classList.remove('act'));
   document.getElementById('pg-'+id).classList.add('act');
   document.querySelectorAll('.nl').forEach(l=>l.classList.remove('act'));
-  const navMap={home:0,services:1,'health-check':1,servicenow:1,haloitsm:1,freshworks:1,anthropic:1,openai:1,talent:1,'talent-pool':1,'thank-you':1,engagement:2,about:3,markets:3,contact:4,privacy:4,'enquiry-thanks':4};
+  const navMap={home:0,services:1,'health-check':1,servicenow:1,haloitsm:1,freshworks:1,anthropic:1,openai:1,talent:1,'talent-pool':1,'thank-you':1,engagement:2,about:3,markets:3,contact:4,privacy:4,'capability-statement':3,'enquiry-thanks':4};
   const directLinks=document.querySelectorAll('.nls > .nl');
   if(directLinks[navMap[id]])directLinks[navMap[id]].classList.add('act');
   // Close mobile nav
