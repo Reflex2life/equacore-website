@@ -61,7 +61,7 @@ ROUTES = {
     ),
     "haloitsm": (
         "Halo Services (HaloITSM, HaloPSA, HaloCRM) — EquaCore Digital",
-        "EquaCore Digital is a Full Halo Technology Alliance Partner implementing HaloITSM, HaloPSA, and HaloCRM — covering migrations, process alignment, onboarding, and post-go-live managed support.",
+        "EquaCore Digital is a HaloITSM Reseller and Implementation Partner implementing HaloITSM, HaloPSA, and HaloCRM — covering migrations, process alignment, onboarding, and post-go-live managed support.",
     ),
     "freshworks": (
         "Freshworks Services & Implementation — EquaCore Digital",
@@ -89,7 +89,7 @@ ROUTES = {
     ),
     "about": (
         "About — EquaCore Digital",
-        "EquaCore Digital is a Full Halo Technology Alliance Partner, Freshworks Partner, Anthropic Partner and OpenAI Partner, with independent ServiceNow services. Founded by service management practitioners and based in Lagos, Nigeria.",
+        "EquaCore Digital is a HaloITSM Reseller and Implementation Partner, Freshworks Reseller Partner, Anthropic Partner and OpenAI Partner, with independent ServiceNow services. Founded by service management practitioners and based in Lagos, Nigeria.",
     ),
     "markets": (
         "Where we work — EquaCore Digital",
