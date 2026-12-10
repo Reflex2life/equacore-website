@@ -89,7 +89,10 @@ BRAND_RISKS = [
     # ── Direct partnership claims ────────────────────────────────────────────
     ("Partnership claim",
      r"\bServiceNow\s+[Pp]artner\b|\b[Pp]artner\b.{0,30}\bServiceNow\b|"
-     r"\bImplementation\s+Partner\b|\bAuthoriz(?:ed|ation)\b.{0,30}\bServiceNow\b|"
+     # The sanctioned Halo title is "HaloITSM Reseller and Implementation Partner".
+     # Bare "Implementation Partner" stays a ServiceNow-restricted claim.
+     r"(?<!HaloITSM Reseller and )\bImplementation\s+Partner\b|"
+     r"\bAuthoriz(?:ed|ation)\b.{0,30}\bServiceNow\b|"
      r"\bCertified\s+ServiceNow\b|\bOfficial\s+ServiceNow\b",
      None),
 
@@ -514,6 +517,12 @@ SELFTEST_CASES: list[tuple[str, str, bool]] = [
      '<img src="/assets/img/team.jpg" alt="ServiceNow team">',   True),
     ("NG-2 HaloITSM implementation still clean",
      "HaloITSM implementation specialists on the bench.",        False),
+    ("Halo reseller title stays clean",
+     "EquaCore is a HaloITSM Reseller and Implementation Partner.", False),
+    ("Bare Implementation Partner still flags",
+     "EquaCore is an Implementation Partner.",                   True),
+    ("ServiceNow Implementation Partner still flags",
+     "EquaCore is a ServiceNow Implementation Partner.",         True),
 ]
 
 def run_selftest() -> int:

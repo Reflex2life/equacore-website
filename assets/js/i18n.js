@@ -35,7 +35,7 @@ const FR = {
   // Fable content streamlining. Keys match decoded English text.
   "API-enabled workflows": "Flux de travail intégrant l’API",
   "Agree the boundaries set out above.": "Convenez des limites définies ci-dessus.",
-  "As a Full Halo Technology Alliance Partner, EquaCore is authorised to implement, configure and support all three Halo products.": "En tant que Full Halo Technology Alliance Partner, EquaCore est autorisé à mettre en œuvre, configurer et prendre en charge les trois produits Halo.",
+  "As a HaloITSM Reseller and Implementation Partner, EquaCore is authorised to implement, configure and support all three Halo products.": "En tant que HaloITSM Reseller and Implementation Partner, EquaCore est autorisé à mettre en œuvre, configurer et prendre en charge les trois produits Halo.",
   "Built by service management practitioners": "Fondé par des praticiens de la gestion des services",
   "CMDB Health Check — a ServiceNow advisory assessment of configuration data.": "Bilan de santé CMDB — une évaluation des données de configuration dans le cadre d’une mission de conseil ServiceNow.",
   "ChatGPT can support individual and team work within an organisation-managed environment.": "ChatGPT peut accompagner le travail individuel et collectif dans un environnement géré par l’organisation.",
@@ -47,8 +47,8 @@ const FR = {
   "Each stage ends with a decision or a documented output, so adoption progresses on evidence and with clear ownership.": "Chaque étape se termine par une décision ou un résultat documenté, afin que l’adoption progresse sur la base de preuves et avec des responsabilités clairement définies.",
   "Each stage hands off clearly to the next, and what we learn in operation sets the priorities for improvement.": "Chaque étape assure une transition claire vers la suivante, et les enseignements tirés de l’exploitation définissent les priorités d’amélioration.",
   "Each stage produces evidence for the next decision, and evaluation and feedback set the priorities for improvement.": "Chaque étape apporte des éléments pour la décision suivante, et l’évaluation ainsi que les retours définissent les priorités d’amélioration.",
-  "EquaCore Digital is a Full Halo Technology Alliance Partner implementing HaloITSM, HaloPSA, and HaloCRM — covering migrations, process alignment, onboarding, and post-go-live managed support.": "EquaCore Digital est Full Halo Technology Alliance Partner et met en œuvre HaloITSM, HaloPSA et HaloCRM — migrations, alignement des processus, accompagnement des utilisateurs et support géré après la mise en production.",
-  "EquaCore Digital is a Full Halo Technology Alliance Partner, Freshworks Partner, Anthropic Partner and OpenAI Partner, with independent ServiceNow services. Founded by service management practitioners and based in Lagos, Nigeria.": "EquaCore Digital est Full Halo Technology Alliance Partner, Freshworks Partner, Anthropic Partner et OpenAI Partner, et propose des services ServiceNow indépendants. L’entreprise a été fondée par des praticiens de la gestion des services et est basée à Lagos, au Nigeria.",
+  "EquaCore Digital is a HaloITSM Reseller and Implementation Partner implementing HaloITSM, HaloPSA, and HaloCRM — covering migrations, process alignment, onboarding, and post-go-live managed support.": "EquaCore Digital est un HaloITSM Reseller and Implementation Partner et met en œuvre HaloITSM, HaloPSA et HaloCRM — migrations, alignement des processus, accompagnement des utilisateurs et support géré après la mise en production.",
+  "EquaCore Digital is a HaloITSM Reseller and Implementation Partner, Freshworks Reseller Partner, Anthropic Partner and OpenAI Partner, with independent ServiceNow services. Founded by service management practitioners and based in Lagos, Nigeria.": "EquaCore Digital est un HaloITSM Reseller and Implementation Partner, Freshworks Reseller Partner, Anthropic Partner et OpenAI Partner, et propose des services ServiceNow indépendants. L’entreprise a été fondée par des praticiens de la gestion des services et est basée à Lagos, au Nigeria.",
   "EquaCore Digital is a Nigeria-based team of ServiceNow specialists headquartered in Lagos. We place pre-vetted ServiceNow administrators, developers, solution architects and business analysts, run managed operations and provide independent advisory for organisations in Nigeria and across West Africa, with delivery that extends to clients in the UK and Europe.": "EquaCore Digital est une équipe de spécialistes ServiceNow basée au Nigeria, dont le siège se trouve à Lagos. Nous plaçons des administrateurs, développeurs, architectes de solutions et analystes métier ServiceNow présélectionnés, assurons l’exploitation gérée et proposons un conseil indépendant aux organisations au Nigeria et en Afrique de l’Ouest, avec des prestations également destinées à des clients au Royaume-Uni et en Europe.",
   "EquaCore Digital is based in Lagos, Nigeria, and works with organisations in Nigeria, across West Africa, the UK and Europe.": "EquaCore Digital est basé à Lagos, au Nigeria, et travaille avec des organisations au Nigeria, en Afrique de l’Ouest, au Royaume-Uni et en Europe.",
   "Every engagement has a written scope, a named lead and change control. Work outside the agreed scope is discussed and written down before it is added.": "Chaque mission repose sur un périmètre écrit, un responsable désigné et une gestion des changements. Les travaux hors du périmètre convenu sont discutés et consignés par écrit avant d’être ajoutés.",
@@ -117,10 +117,10 @@ const FR = {
   "Where we work →": "Où nous intervenons →",
   "Within one business day, we confirm receipt and match against open opportunities.": "Dans un délai d’un jour ouvré, nous confirmons la réception et comparons votre profil aux opportunités disponibles.",
   "Work outside the agreed scope is discussed and written down before it is added.": "Les travaux hors du périmètre convenu sont discutés et consignés par écrit avant d’être ajoutés.",
-  "Yes. EquaCore Digital is a Full Halo Technology Alliance Partner, authorised to implement and support HaloITSM, HaloPSA and HaloCRM.": "Oui. EquaCore Digital est Full Halo Technology Alliance Partner, autorisé à mettre en œuvre et prendre en charge HaloITSM, HaloPSA et HaloCRM.",
+  "Yes. EquaCore Digital is a HaloITSM Reseller and Implementation Partner, authorised to implement and support HaloITSM, HaloPSA and HaloCRM.": "Oui. EquaCore Digital est un HaloITSM Reseller and Implementation Partner, autorisé à mettre en œuvre et prendre en charge HaloITSM, HaloPSA et HaloCRM.",
   "Yes. Our talent base is primarily Nigerian, and we work with clients in the UK, Europe and across West Africa.": "Oui. Notre vivier de talents est principalement nigérian, et nous travaillons avec des clients au Royaume-Uni, en Europe et en Afrique de l’Ouest.",
   "Your registration is now in our system. We’ll review your profile within one business day and reach out when a relevant opportunity emerges.": "Votre inscription est désormais enregistrée dans notre système. Nous examinerons votre profil dans un délai d’un jour ouvré et vous contacterons lorsqu’une opportunité pertinente se présentera.",
-  "is an omnichannel customer relationship platform for sales, marketing, and customer service teams. As a Full Halo Technology Alliance Partner, EquaCore can implement and support any or all three.": "est une plateforme de relation client omnicanale destinée aux équipes commerciales, marketing et de service client. En tant que Full Halo Technology Alliance Partner, EquaCore peut mettre en œuvre et prendre en charge un ou plusieurs de ces trois produits.",
+  "is an omnichannel customer relationship platform for sales, marketing, and customer service teams. As a HaloITSM Reseller and Implementation Partner, EquaCore can implement and support any or all three.": "est une plateforme de relation client omnicanale destinée aux équipes commerciales, marketing et de service client. En tant que HaloITSM Reseller and Implementation Partner, EquaCore peut mettre en œuvre et prendre en charge un ou plusieurs de ces trois produits.",
   "permanent placement, fixed-term contract, and embedded squads.": "placement permanent, contrat à durée déterminée et équipes intégrées.",
   "Process": "Processus",
   "Technology": "Technologie",
@@ -293,7 +293,7 @@ const FR = {
   "Four distinct relationships.": "Quatre relations distinctes.",
   "These relationships sit alongside our work in Talent, Managed Services, and Advisory. Our ServiceNow® services are independent.":
     "Ces relations complètent nos activités de talents, de services gérés et de conseil. Nos services ServiceNow® sont indépendants.",
-  "Freshworks Partner": "Partenaire Freshworks",
+  "Freshworks Reseller Partner": "Freshworks Reseller Partner",
   "Digital and process improvement": "Amélioration numérique et des processus",
   "Better processes.": "De meilleurs processus.",
   "Smarter digital operations.": "Des opérations numériques plus intelligentes.",
@@ -542,7 +542,7 @@ const FR = {
   "Explore all services": "Découvrir tous les services",
 
   // ---- Home hero ----
-  "Full Halo Technology Alliance Partner": "Partenaire à part entière du Halo Technology Alliance",
+  "HaloITSM Reseller and Implementation Partner": "HaloITSM Reseller and Implementation Partner",
   "Anthropic Partner": "Partenaire Anthropic",
   "OpenAI Partner": "Partenaire OpenAI",
 
@@ -719,8 +719,8 @@ const FR = {
   // ---- Partner credentials (home hero + About) ----
   "Partnerships": "Partenariats",
   "Technology Partnerships": "Partenariats technologiques",
-  "EquaCore Digital is a Full Halo Technology Alliance Partner, Freshworks Partner, Anthropic Partner and OpenAI Partner. These relationships sit alongside our work in Talent, Managed Services, and Advisory. Our ServiceNow® services are independent.":
-    "EquaCore Digital est partenaire à part entière du Halo Technology Alliance, partenaire Freshworks, partenaire Anthropic et partenaire OpenAI. Ces relations complètent nos activités dans les domaines des talents, des services gérés et du conseil. Nos services ServiceNow® sont indépendants.",
+  "EquaCore Digital is a HaloITSM Reseller and Implementation Partner, Freshworks Reseller Partner, Anthropic Partner and OpenAI Partner. These relationships sit alongside our work in Talent, Managed Services, and Advisory. Our ServiceNow® services are independent.":
+    "EquaCore Digital est un HaloITSM Reseller and Implementation Partner, Freshworks Reseller Partner, partenaire Anthropic et partenaire OpenAI. Ces relations complètent nos activités dans les domaines des talents, des services gérés et du conseil. Nos services ServiceNow® sont indépendants.",
 
   // ---- About page ----
   "EquaCore was founded by experienced service management professionals who believe in implementation over theory — discipline over shortcuts, and outcomes over activity.":
@@ -1084,8 +1084,8 @@ const FR = {
   "Quick Links": "Liens rapides",
   "All rights reserved.": "Tous droits réservés.",
   "Digital Operations. Delivered Right.": "Opérations numériques. Bien exécutées.",
-  "ServiceNow® is a registered trademark of ServiceNow, Inc. HaloITSM™, HaloPSA™, and HaloCRM™ are trademarks of Halo Service Solutions Ltd. EquaCore Digital is an authorised Halo Technology Alliance Partner. EquaCore Digital is not affiliated with, endorsed by, or sponsored by ServiceNow, Inc. References to these platforms describe the technologies we implement and support on behalf of clients.":
-    "ServiceNow® est une marque déposée de ServiceNow, Inc. HaloITSM™, HaloPSA™ et HaloCRM™ sont des marques de Halo Service Solutions Ltd. EquaCore Digital est un partenaire agréé du Halo Technology Alliance. EquaCore Digital n'est affiliée à ServiceNow, Inc., ni soutenue ou parrainée par cette société. Les références à ces plateformes décrivent les technologies que nous implémentons et prenons en charge pour le compte de nos clients.",
+  "ServiceNow® is a registered trademark of ServiceNow, Inc. HaloITSM™, HaloPSA™, and HaloCRM™ are trademarks of Halo Service Solutions Ltd. EquaCore Digital is an authorised HaloITSM Reseller and Implementation Partner. EquaCore Digital is not affiliated with, endorsed by, or sponsored by ServiceNow, Inc. References to these platforms describe the technologies we implement and support on behalf of clients.":
+    "ServiceNow® est une marque déposée de ServiceNow, Inc. HaloITSM™, HaloPSA™ et HaloCRM™ sont des marques de Halo Service Solutions Ltd. EquaCore Digital est un HaloITSM Reseller and Implementation Partner agréé. EquaCore Digital n'est affiliée à ServiceNow, Inc., ni soutenue ou parrainée par cette société. Les références à ces plateformes décrivent les technologies que nous implémentons et prenons en charge pour le compte de nos clients.",
   "+234 815 698 8358 (Sales)": "+234 815 698 8358 (Ventes)",
   "+234 808 660 2573 (Direct)": "+234 808 660 2573 (Ligne directe)",
   "Get in Touch": "Nous contacter",
